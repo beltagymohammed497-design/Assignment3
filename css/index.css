@@ -1,0 +1,824 @@
+body{
+    margin: 0;
+    font-family: Exo, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* ############################################## Start navbar ######################################################## */
+.session1{
+   background-color: #F5F3FF;
+    position: fixed;
+    width: 100%;
+    border-bottom: 1px solid #DDD6FF;
+    z-index: 10;
+   
+}
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   width: 70%;
+   margin: auto;
+   
+}
+.logo{
+    display: flex;
+}
+.logo p{
+    padding: 5px 5px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333333;
+    font-family: Exo, sans-serif;
+}
+.logo img{
+    margin: 20px 0;
+    width: 30px;
+    display: block;
+    padding: 10px;
+    background-color: #8E51FF;
+    border-radius: 15px;
+    
+}
+.list ul{
+    display: flex;
+}
+.list ul li{
+    padding: 15px 20px;
+    list-style: none;
+   
+}
+.list ul li a{
+    text-decoration: none;
+    font-family: Exo, sans-serif;
+     color:#333333 ;
+     
+     position: relative;
+}
+.list ul li :hover{
+    color: oklch(0.541 0.281 293.009);
+    transition: 0.2s;
+}
+.list ul li a.Home{
+    color: oklch(0.541 0.281 293.009);
+}
+.list ul li a.Home::after{
+    content: "";
+    position: absolute;
+    width: 42px;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color:oklch(0.541 0.281 293.009);
+}
+.list ul li a:after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    height: 2px;
+    width: 0px;
+    background-color:oklch(0.541 0.281 293.009);
+}
+.list ul li a:hover::after{
+    width: 100%;
+    transition: 0.5s;
+}
+/* ############################################## End navbar ######################################################## */
+/* ############################################## start session2 ######################################################## */
+.container2{
+    width: 80%;
+    margin: auto;
+}
+.content-session2{
+    padding-left: 80px;
+}
+.image-session2{
+    /* background-color: aqua; */
+    border:2px solid #E0E3E7;
+    border-radius: 15px;
+}
+.image-session2 img{
+    width: 500px;
+    margin: 20px;
+    border-radius: 15px;
+    display: block;
+    
+}
+.image-session2{
+    position: relative;
+}
+.image-session2 p{
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-weight: 700;
+    line-height: 20px;
+    background-color: #8E51FF;
+}
+.content-session2 .three-p p{
+    padding: 5px 10px;
+    margin: 0 4px;
+    font-size: 14px;
+    border-radius: 15px;
+    display: inline-block;
+    color: #FFFFFF;
+    background-color: #A684FF;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+.content-session2 .heading span{
+    color: #8E51FF;
+}
+.content-session2 h1{
+    font-size: 48px;
+}
+
+.content-session2 button img{
+    width: 25px;
+    padding: 6px;
+    margin: 10px 5px;
+}
+.content-session2 button{
+    background-color: gray;
+   width: 600px;
+   padding: 1px;
+   margin: 10px 0;
+   display: flex;
+   justify-content: center;
+   border-radius: 35px;
+}
+button.btn-one{
+    background-color: #8E51FF;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+}
+button.btn-one:hover{
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+button.btn-two:hover{
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+button.btn-two{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: rgb(51, 51, 51);
+    background-color: #FFFFFF;
+    border:  2px solid #D1D5DC;
+}
+.session2{
+    display: flex;
+    padding-top: 200px;
+    justify-content: space-around;
+    align-items: center;
+}
+.price{
+    display: flex;
+  padding-top: 30px ;
+}
+.price p{
+    margin: auto 10px;
+     padding: 5px 2px;
+}
+.price .Save{
+    background: #FFE2E2;
+    padding: 5px 5px;
+    color: oklch(0.577 0.245 27.325);
+    border-radius: 15px;
+}
+.price .dash{
+    font-weight: 400;
+    font-size: 24px;
+    text-decoration: line-through;
+     color: rgb(51, 51, 51);
+}
+.price .price-product{
+    font-weight: 700;
+    font-size: 36px;
+    color: rgb(51, 51, 51);
+}
+.content-words{
+    font-weight: 400;
+    line-height: 33px;
+    font-size: 20px;
+    color: rgb(51, 51, 51);
+}
+.interest-free {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: rgb(51, 51, 51);
+}
+/* ############################################## end session2 ######################################################## */
+/* ############################################## Start session3 ######################################################## */
+.session3{
+    margin-top: 80px;
+    padding-bottom: 100px;
+    width: 100%;
+    background-color: #F7F5FF;
+}
+.big{
+    width: 80%;
+    margin: 40px auto;
+    border:2px solid #D1D5DC ;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+}
+.content-heading{
+    text-align: center;
+    padding: 80px 0 2px 0;
+    
+}
+.content-heading h2{
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    color: rgb(51, 51, 51);
+}
+.content-heading h2 span{
+    color: #8E51FF;
+}
+.content-heading p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    color:rgb(51, 51, 51) ;
+}
+thead .text-align{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+thead .text-align p{
+     font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color:rgb(51, 51, 51);
+    
+}
+thead .text-align p.color{
+   color: oklch(0.606 0.25 292.717);
+}
+.text-align img{
+    padding: 2px 0;
+}
+.text-align{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color:rgb(51, 51, 51) ;
+}
+table{ 
+    width: 100%;
+    padding: 0px  0 0 40px;
+}
+table td{
+  padding: 15px 0;
+   
+}
+.card1{
+    width: 100%;
+    margin:30px auto;
+}
+table img{
+   width: 22px;
+   padding-right: 10px;
+   vertical-align: bottom;
+}
+.card{
+    padding-left:10px ;
+    color:rgb(51, 51, 51);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+}
+tbody td.back-ground{
+    width: 200px;
+}
+.back-ground{
+   border-radius: 15px;
+}
+table{
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+}
+th , td{
+    border-bottom: 2px solid  #D1D5DC ;
+}
+.color-orange{
+color: oklch(0.646 0.222 41.116)
+}
+.color-white{
+    color: white;
+    font-size: 14px;
+}
+.font-size{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    color: oklch(0.491 0.27 292.581);
+}
+.font-size2{
+      font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+     color:rgb(51, 51, 51);
+}
+.colum-one{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 24px;
+    color:rgb(51, 51, 51);
+}
+.span-one{
+     background-color:#8E51FF;
+    padding: 5px;
+    border-radius: 10px;
+}
+.Winner{
+    background-color: #FFFFFF;
+    width: 20%;
+    margin: auto;
+    padding: 1px;
+    display: flex;
+    border-radius: 20px;
+    border: 2px solid  #D1D5DC ;
+    
+}
+
+.Winner img{
+    width: 30px;
+    padding-top: 20px;
+    margin: 0 15px 0 30px;
+   
+}
+.content-winner{
+    padding-top: 11px;
+}
+.content-winner h4{
+    font-size:18px ;
+    font-weight: 700;
+    line-height: 28px;
+    color: oklch(0.627 0.194 149.214);
+    margin: 0;
+}
+.content-winner p{
+    font-size:14px ;
+    font-weight:400 ;
+    line-height:20px ;
+    color: oklch(0.627 0.194 149.214);
+    margin: 0 0 8px 0;
+}
+/* ############################################## End session3 ######################################################## */
+/* ############################################## Start session4 ######################################################## */
+.session4{
+    width: 80%;
+    margin: auto;
+   
+}
+.scroll{
+    border: 2px solid #E5E7EB;
+    /* width:28%; */
+    padding: 40px;
+    border-radius: 25px;
+    position: sticky;
+    top: 70px;
+    
+    
+}
+.hedaing-Customers{
+    text-align: center;
+    margin: 60px 0;
+}
+.hedaing-Customers h2{
+    font-size: 36px;
+    font-weight:700 ;
+    line-height:40px ;
+    margin-bottom: 15px;
+    color:rgb(51, 51, 51) ;
+}
+.hedaing-Customers span{
+    color:#7F22FE;
+}
+.hedaing-Customers p{
+    font-size: 20px;
+    font-weight:400 ;
+    line-height:28px ;
+    margin-top: 0;
+    color:rgb(51, 51, 51) ;
+}
+.session-left span img{
+    width: 30px; 
+}
+.hight-scroll{
+    color:rgb(51, 51, 51) ;
+}
+.session-left{
+    text-align: center;
+}
+.session-left h3{
+    font-size:60px;
+    font-weight: 700;
+    line-height: 60px;
+    margin: 0;
+}
+.left-line img{
+    width: 15px;
+
+}
+.scroll-line{
+    width: 300px;
+    background-color: #E5E7EB;
+    height: 12px;
+    margin: auto ;
+    border-radius: 15px;
+     
+}
+.info{
+    width: 250px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+    
+}
+.left-line span{
+  display: flex;
+  padding: 0 10px;
+}
+.left-line{
+    display: flex;
+    margin: 20px 0;
+}
+.change-one{
+     width: 200px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+    
+}
+.change-tow{
+     width: 100px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+}
+.change-three{
+     width: 50px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+}
+.change-four{
+     width: 10px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+
+}
+.change-one{
+     width: 200px;
+    background-color: #F0B100;
+    height: 12px;
+    border-radius: 15px;
+    
+}
+.line-bottom{
+    width: 90%;
+    margin: auto;
+    height: 1px;
+    background-color: gray;
+}
+.presentage{
+    display: flex;
+    text-align: center;
+}
+.Would-recommend{
+    margin:0 50px;
+}
+
+.display{
+    display: flex;
+    justify-content: space-between;
+}
+.flex{
+   display: flex;
+}
+.image-Marcus{
+    padding-left: 0;
+}
+.image-Marcus img{
+    width: 60px;
+    margin: 30px 15px 0 0;
+    border-radius: 50% ;
+    border: 2px solid #A684FF;
+}
+.star img{
+    width: 15px;
+}
+.person-description2{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 40px;
+    padding:20px 10px;
+    
+   
+}
+.star span{
+    margin-left: 5px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
+.person-description{
+     border: 2px solid #E5E7EB;
+     border-radius: 15px;
+}
+.over{
+    padding-left: 35px;
+    color:rgb(51, 51, 51)  ;
+}
+.The-DJI{
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height:29px ;
+    margin-top: 0;
+}
+.Verified-Purchase h4{
+    background-color: #EDE9FE;
+    color:oklch(0.432 0.232 292.759);
+    padding: 8px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height:16px ;
+}
+.Verified-Purchase p{
+    font-size: 14px;
+    margin-left: 40px;
+    font-weight: 400;
+    line-height:20px ;
+}
+.over2{
+    margin: 30px 0;
+}
+.btn-over{
+    background-color: #8E51FF;
+    padding: 15px 50px;
+    margin-left: 40%;
+    margin-top: 60px;
+    border: 2px solid ; 
+    border-radius: 40px;
+    font-size:16px ;
+    font-weight:600 ;
+    line-height: 24px;
+    color: white;
+}
+.btn-over:hover{
+    background-color: white;
+    color: #8E51FF;
+    border: 2px solid #8E51FF ;
+    font-size:16px ;
+    font-weight:600 ;
+    line-height: 20px;
+    transition: 0.4s;
+}
+/* ############################################## End session4 ######################################################## */
+/* ############################################## Start session5 ######################################################## */
+.session5{
+    background-color: #F7F5FF;
+    margin-top: 60px;
+    padding: 60px;
+    
+     color:rgb(51, 51, 51) ;
+}
+.Complete-Your{
+    text-align: center;
+}
+.Complete-Your h2{
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+}
+.Complete-Your span{
+    color: #7F22FE;
+}
+.Complete-Your p{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+}
+.image-Setup img{
+  width: 250px;
+  margin: 26px 0 0 0;
+  border-radius: 15px;
+}
+.image-Setup{
+   text-align: center;
+}
+.card-Setup{
+    width: 20%;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    border: 2px solid #E5E7EB;
+    margin:40px auto;
+}
+.content-Setup{
+    padding: 0 20px 40px 20px;
+}
+.span1{
+    margin-right: 70px;
+    
+}
+.content-Setup h4{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+}
+.content-Setup .span1{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+}
+.content-Setup .span2{
+    background-color: #8E51FF;
+    padding: 10px 10px;
+    color: white;
+    border-radius: 15px;
+}
+.position-Accessory{
+    position: relative;
+}
+.Accessory{
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    background-color: #00BBA7;
+    padding: 5px 15px ;
+    border-radius: 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+}
+.Essential{
+    background-color: #00C950;
+}
+.Power{
+    background-color: #00B8DB;
+}
+.Safety{
+    background-color: #FF6900;
+}
+.image-Setup img:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+.cards-Complete{
+    display: flex;
+}
+.btn-View{
+     background-color: white;
+    padding: 15px 35px;
+    margin-left: 42%;
+    margin-top: 60px;
+    border: 2px solid #7F22FE; 
+    border-radius: 40px;
+    font-size:16px ;
+    font-weight:600 ;
+    line-height: 24px;
+    color: #7F22FE;
+}
+.btn-View:hover{
+    color: white;
+    background-color:#7F22FE ;
+    transition: 0.5s;
+     font-size:16px ;
+    font-weight:600 ;
+    line-height: 24px;
+}
+/* ############################################## End session5 ######################################################## */
+
+/* ############################################## Start session6 ######################################################## */
+.session6{
+    background-color: #101828;
+}
+.DJI-foot{
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+.DJI img{
+    width: 40px;
+    background-color:#7F22FE ;
+    border-radius: 15px;
+    margin: 25px 0 0 0;
+    
+}
+.DJI {
+    width: 25%;
+    color: white;
+}
+.flex-dji{
+    display: flex;
+   
+}
+.DJI span{
+    margin: 30px 10px;
+    display: block;
+}
+.dji span{
+     font-size:24px ;
+    font-weight:700 ;
+    line-height: 32px;
+}
+.DJI a{
+    color: white;
+    margin:0 5px;
+    padding: 10px 15px;
+    background-color: #1E2939;
+    border-radius: 10px;
+}
+.fa-facebook-f:hover{
+    background-color: #1877F2;
+}
+.fa-twitter:hover{
+    background-color: #1877F2;
+}
+.fa-instagram:hover{
+    background-color: #E4405F;
+}
+.fa-youtube:hover{
+    background-color: #FF0000;
+}
+.dji-p p{
+   padding-bottom: 40px;
+   font-size:16px ;
+    font-weight:400 ;
+    line-height: 26px;
+
+}
+.Products {
+    margin: 10px 60px;
+}
+.Products h3{
+    color: white;
+    margin-left: 40px;
+}
+.Products ul li a{
+  text-decoration: none;
+  color: white;
+  color:#7e8ca1 ;
+ 
+}
+.Products ul li{
+    list-style: none;
+     padding: 10px 0;
+}
+.Products ul li a:hover{
+    color: white;
+    transition: 0.5s;
+}
+.DJI-line{
+    width: 80%;
+    margin: auto;
+    height: 1px;
+    background-color: #1E2939;
+}
+.Privacy-Policy{
+    padding: 30px 0;
+    width: 80%;
+    margin: auto;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.Privacy-image img{
+    width: 50px;
+    background-color: white;
+    padding: 10px;
+    margin: 0 8px;
+    border-radius: 10px;
+}
+.Privacy-one img{
+    width: 28px;
+}
+.Privacy-three img{
+    width: 60px;
+}
+/* ############################################## End session6 ######################################################## */
